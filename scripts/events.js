@@ -128,4 +128,11 @@ const events = [
     location: 'Frauenkirche Glurns',
     link: 'https://www.volksmusikverein.org/veranstaltungen/#Event-68'
   },
+  {
+    title: '"Dozeihl!" - Dreikönigskonzert 2027',
+    date: '2027-01-06',
+    time: '17:00',
+    location: 'Pfarrkirche Maria Hilf Steinhaus',
+    link: ''
+  }
 ];
