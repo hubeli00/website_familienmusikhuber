@@ -140,5 +140,5 @@ const events = [
     time: '17:00',
     location: 'Pfarrkirche Maria Hilf Steinhaus',
     link: ''
-  }
+  },
 ];
