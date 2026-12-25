@@ -129,6 +129,13 @@ const events = [
     link: 'https://www.volksmusikverein.org/veranstaltungen/#Event-68'
   },
   {
+    title: 'Weihnachtlicher Abend',
+    date: '2026-12-25'
+    time: '18:00',
+    location: 'Hotel Leitner Mühlbach',
+    link: ''
+  },
+  {
     title: '"Dozeihl!" - Dreikönigskonzert 2027',
     date: '2027-01-06',
     time: '17:00',
