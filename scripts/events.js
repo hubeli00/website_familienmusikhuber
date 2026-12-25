@@ -130,7 +130,7 @@ const events = [
   },
   {
     title: 'Weihnachtlicher Abend',
-    date: '2026-12-25'
+    date: '2026-12-25',
     time: '18:00',
     location: 'Hotel Leitner Mühlbach',
     link: ''
